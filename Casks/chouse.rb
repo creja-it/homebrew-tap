@@ -1,6 +1,6 @@
 cask "chouse" do
-  version "0.1.0"
-  sha256 "3006ccea3aca4b38cd5708a69cdb5c6b7bca1b8f1e031cc4980286fe97498935"
+  version "0.2.0"
+  sha256 "e18a121313301693f19af9feb131ce23055de101617bef8e928190afee534077"
 
   url "https://github.com/creja-it/chouse/releases/download/v#{version}/Chouse-#{version}.zip"
   name "Chouse"
@@ -16,6 +16,8 @@ cask "chouse" do
   uninstall launchctl: "it.creja.chouse"
 
   zap trash: [
+    "~/.agents/skills/chouse",
+    "~/.claude/skills/chouse",
     "~/.config/chouse",
     "~/Library/LaunchAgents/it.creja.chouse.plist",
     "~/Library/Logs/chouse.log",
