@@ -1,6 +1,6 @@
 cask "chouse" do
-  version "0.2.0"
-  sha256 "e18a121313301693f19af9feb131ce23055de101617bef8e928190afee534077"
+  version "0.3.0"
+  sha256 "126de5cdeeb435bff6e26f7a4a511e3806c49d535c2d477515b19180e90c093b"
 
   url "https://github.com/creja-it/chouse/releases/download/v#{version}/Chouse-#{version}.zip"
   name "Chouse"
