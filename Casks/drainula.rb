@@ -1,6 +1,6 @@
 cask "drainula" do
-  version "0.1.0"
-  sha256 "95c158c003480b55702c1ded4fcf58d02669531f1836742e6f00db81fb0c3213"
+  version "0.1.1"
+  sha256 "f0b73fbfd03bb0a19f2d9b0916eb3b1319464dd8825b7e17cb292c7934776839"
 
   url "https://github.com/creja-it/drainula/releases/download/v#{version}/Drainula-#{version}.zip"
   name "Drainula"
